@@ -156,7 +156,7 @@ const AboutHome = () => {
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                             >
-                                                +62 897 4884 990
+                                                +62 897 4884 ****
                                             </a>
                                         </span>
                                     </li>
@@ -206,6 +206,11 @@ const AboutHome = () => {
                             <SkillLogo
                                 img={"/assets/img/logo/_reactjs.png"}
                                 name="React JS"
+                            />
+                            <SkillLogo
+                                img={"/assets/img/logo/_nextjs-gray.png"}
+                                imgHover={"/assets/img/logo/_nextjs.png"}
+                                name="Next.js"
                             />
                             <SkillLogo
                                 img={"/assets/img/logo/_mysql.png"}
