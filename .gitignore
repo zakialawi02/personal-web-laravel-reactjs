@@ -29,3 +29,6 @@ public/build
 # berkas lokal server (dibuat aaPanel, berisi open_basedir) — jangan di-commit
 .user.ini
 .env.testing
+
+# challenge verifikasi SSL (ACME) — dibuat/dihapus otomatis oleh aaPanel
+/public/.well-known/
